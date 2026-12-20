@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "chestwaypoints",
+	"version": "${version}",
+	"name": "Chest Waypoints",
+	"description": "Client-side beacon-style waypoints above the nearest chests, so you can find your builds again. Toggle with a rebindable key.",
+	"authors": [
+		"You"
+	],
+	"license": "CC0-1.0",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.chestwaypoints.client.ChestWaypointsClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
