@@ -3,7 +3,7 @@
 	"id": "chestwaypoints",
 	"version": "${version}",
 	"name": "Chest Waypoints",
-	"description": "Client-side beacon-style waypoints above the nearest chests, so you can find your builds again. Toggle with a rebindable key.",
+	"description": "Client-side beacon-style waypoints above the nearest chests, other blocks, and any entities you pick. Open the settings menu with a rebindable key.",
 	"authors": [
 		"You"
 	],
