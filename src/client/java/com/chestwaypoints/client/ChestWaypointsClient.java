@@ -128,7 +128,7 @@ public class ChestWaypointsClient implements ClientModInitializer {
 
 	private static void onClientTick(Minecraft client) {
 		while (menuKey.consumeClick()) {
-			if (client.player != null && client.screen == null) {
+			if (client.player != null && client.gui.screen() == null) {
 				client.gui.setScreen(new ChestWaypointsScreen());
 			}
 		}
