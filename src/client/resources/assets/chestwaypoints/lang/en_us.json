@@ -1,6 +1,22 @@
 {
 	"key.category.chestwaypoints.main": "Chest Waypoints",
-	"key.chestwaypoints.toggle": "Toggle Chest Waypoints",
-	"message.chestwaypoints.on": "Chest Waypoints: ON",
-	"message.chestwaypoints.off": "Chest Waypoints: OFF"
+	"key.chestwaypoints.open_menu": "Open Chest Waypoints Menu",
+	"gui.chestwaypoints.title": "Chest Waypoints",
+	"gui.chestwaypoints.enabled": "Waypoints",
+	"gui.chestwaypoints.option": "%s: %s",
+	"gui.chestwaypoints.range": "Detection range: %s blocks",
+	"gui.chestwaypoints.entities": "Select Entities... (%s selected)",
+	"gui.chestwaypoints.entities.title": "Select Entities (type to search)",
+	"gui.chestwaypoints.search": "Search entities",
+	"gui.chestwaypoints.page": "Page %s / %s  (%s found)",
+	"target.chestwaypoints.chest": "Chests",
+	"target.chestwaypoints.trapped_chest": "Trapped Chests",
+	"target.chestwaypoints.ender_chest": "Ender Chests",
+	"target.chestwaypoints.barrel": "Barrels",
+	"target.chestwaypoints.shulker_box": "Shulker Boxes",
+	"label.chestwaypoints.chest": "Chest",
+	"label.chestwaypoints.trapped_chest": "Trapped Chest",
+	"label.chestwaypoints.ender_chest": "Ender Chest",
+	"label.chestwaypoints.barrel": "Barrel",
+	"label.chestwaypoints.shulker_box": "Shulker Box"
 }

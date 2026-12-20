@@ -2,7 +2,8 @@
 
 Client-side only. Draws a beacon-style beam (plus a "Chest 42m" label) above the nearest chests
 so you can find spots in your builds again. The nearest chest is gold, the rest are cyan.
-Trapped chests count too. Nothing is sent to the server.
+You can also pick any entities (mobs, players, item frames, ...) and they get lime green beams
+that follow them around. Nothing is sent to the server.
 
 ## Build
 Needs JDK 25.
@@ -19,9 +20,18 @@ Fabric API for 26.3 (and Fabric Loader 0.19.5 or newer).
    Unzip it and use `chestwaypoints-1.0.0.jar` (ignore the `-sources` jar).
 
 ## Controls
-Options > Controls > Key Binds > "Chest Waypoints" > "Toggle Chest Waypoints" (default: B).
-Rebind it like any other key. The on/off state is remembered between launches.
+Options > Controls > Key Binds > "Chest Waypoints" > "Open Chest Waypoints Menu" (default: B).
+Rebind it like any other key. Pressing it opens a menu where you can:
+
+- turn all waypoints on or off
+- choose which blocks get waypoints: chests, trapped chests, ender chests, barrels, shulker boxes
+- pick which entities get waypoints: "Select Entities..." opens a searchable list of every entity type
+- change the detection range (16 to 256 blocks, in steps of 16)
+
+Your choices are saved to `config/chestwaypoints.properties` and remembered between launches.
+Each beam starts at the block the chest is in and goes straight up.
 
 ## Tweaks
-The constants at the top of `ChestWaypointsClient.java` control how many chests get a beam
-(default 5), search range (default 128 blocks), beam height, and whether labels show.
+The constants at the top of `ChestWaypointsClient.java` control how many waypoints show at once
+(blocks: 5, entities: 10), beam height, and whether labels show.
+To add another block type to the menu, add one line to `WaypointTarget.java` and one line to the lang file.
